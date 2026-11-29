@@ -1,0 +1,95 @@
+{
+ "title": "Album Kenangan",
+ "photos": [
+  {
+   "id": "p01",
+   "src": "photos/p01.jpg",
+   "caption": "Edisi Kodak Portra 400",
+   "order": 1000
+  },
+  {
+   "id": "p02",
+   "src": "photos/p02.jpg",
+   "caption": "Pink di depan pintu kayu",
+   "order": 2000
+  },
+  {
+   "id": "p03",
+   "src": "photos/p03.jpg",
+   "caption": "Senyum lebar hari ini",
+   "order": 3000
+  },
+  {
+   "id": "p04",
+   "src": "photos/p04.jpg",
+   "caption": "Serba pink dari ujung ke ujung",
+   "order": 4000
+  },
+  {
+   "id": "p05",
+   "src": "photos/p05.jpg",
+   "caption": "Mirror selfie, cardigan kuning",
+   "order": 5000
+  },
+  {
+   "id": "p06",
+   "src": "photos/p06.jpg",
+   "caption": "Berdua",
+   "order": 6000
+  },
+  {
+   "id": "p07",
+   "src": "photos/p07.jpg",
+   "caption": "Pojok piringan hitam & TV merah",
+   "order": 7000
+  },
+  {
+   "id": "p08",
+   "src": "photos/p08.jpg",
+   "caption": "Sore di gang",
+   "order": 8000
+  },
+  {
+   "id": "p09",
+   "src": "photos/p09.jpg",
+   "caption": "Kamera saku di depan cermin",
+   "order": 9000
+  },
+  {
+   "id": "p10",
+   "src": "photos/p10.jpg",
+   "caption": "Makan-makan dulu",
+   "order": 10000
+  },
+  {
+   "id": "p11",
+   "src": "photos/p11.jpg",
+   "caption": "Cermin rotan",
+   "order": 11000
+  },
+  {
+   "id": "p12",
+   "src": "photos/p12.jpg",
+   "caption": "Belanja sepatu, serba merah",
+   "order": 12000
+  },
+  {
+   "id": "p13",
+   "src": "photos/p13.jpg",
+   "caption": "Selfie di rumah",
+   "order": 13000
+  },
+  {
+   "id": "p14",
+   "src": "photos/p14.jpg",
+   "caption": "Jadi panitia konser & bazar",
+   "order": 14000
+  },
+  {
+   "id": "p15",
+   "src": "photos/p15.jpg",
+   "caption": "Perjalanan naik bus",
+   "order": 15000
+  }
+ ]
+}
